@@ -1,0 +1,6 @@
+{
+  "name": "Mangata",
+  "description": "Real-time responsive Web and Android app tracker & reader for admin-approved manhwa and manhua, with live cPanel DB sync and forced update checks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
